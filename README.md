@@ -18,7 +18,7 @@ Los datos son reales: un panel mensual de 4,88 millones de registros y 154 varia
 - LightGBM con undersampling y pesos por antigüedad del dato.
 - Cuatro modelos entrenados con 30 a 100 semillas cada uno y un ensamble final.
 
-**Resultado:** aplicar el modelo a la campaña de retención daría una ganancia estimada de 410 millones de pesos. Tercer puesto entre 70 participantes en la competencia de la materia.
+**Resultado:** aplicar el modelo a la campaña de retención daría una ganancia estimada de 410 millones de pesos. Tercer puesto en una competencia de 70 participantes.
 
 Video: https://youtu.be/TA2vhRA_cMY
 
@@ -39,7 +39,7 @@ Los notebooks están en R y conservan comentadas algunas pruebas, para documenta
 
 ## Contexto
 
-Trabajo de desarrollo de modelos, análisis y predicción en competencia, realizado en la materia Data Mining en Economía y Finanzas, dirigida por Gustavo Denicolay, Maestría en Ciencia de Datos e IA, Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires (2025).
+Modelos, análisis y predicción desarrollados en competencia en Data Mining en Economía y Finanzas, dirigida por Gustavo Denicolay, Maestría en Ciencia de Datos e IA, Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires (2025).
 
 ## Contacto
 
