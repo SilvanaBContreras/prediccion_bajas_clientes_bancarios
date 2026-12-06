@@ -1,0 +1,12 @@
+# datos y salidas que no se publican
+datos/
+predicciones/
+*.csv
+*.csv.gz
+*.rds
+*.RData
+.RDataTmp
+.Rhistory
+kaggle.json
+*token*
+secrets.sh
