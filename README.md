@@ -18,7 +18,7 @@ Los datos son reales: un panel mensual de 4,88 millones de registros y 154 varia
 - LightGBM con undersampling y pesos por antigüedad del dato.
 - Cuatro modelos entrenados con 30 a 100 semillas cada uno y un ensamble final.
 
-**Resultado:** aplicar el modelo a la campaña de retención daría una ganancia estimada de 410 millones de pesos. Tercer puesto en una competencia de 70 participantes.
+**Resultado:** aplicar el modelo a la campaña de retención daría una ganancia estimada de 410 millones de pesos. Cuarto puesto en una competencia de 80 participantes.
 
 Video: https://youtu.be/TA2vhRA_cMY
 
